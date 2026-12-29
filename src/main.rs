@@ -18,7 +18,7 @@ Pemakaian:
       --fps 24|30|60                  (bawaan: fps proyek)
       --hevc                          pakai HEVC, bukan H.264
       --bitrate KBPS                  (bawaan: sesuai ukuran)
-      --mesin nvenc|amf|cpu           (bawaan: otomatis)
+      --mesin nvenc|amf|videotoolbox|cpu  (bawaan: otomatis)
   cancut hapus-kunci                  hapus semua API key dan login Google CanCut dari komputer ini
   cancut --help | --version
 ";
@@ -43,7 +43,7 @@ fn cli(a: &[String]) -> anyhow::Result<()> {
                 cancut::secrets::delete(p.id())?;
             }
             cancut::akun::Account::new().forget()?;
-            println!("Semua API key dan login Google CanCut dihapus dari Windows Credential Manager");
+            println!("Semua API key dan login Google CanCut dihapus dari {}", cancut::sistem::BRANKAS);
         }
         "ekspor" => {
             let (Some(p), Some(o)) = (a.get(1), a.get(2)) else { anyhow::bail!("Sebutkan file proyek dan file hasil") };
@@ -58,6 +58,7 @@ fn cli(a: &[String]) -> anyhow::Result<()> {
                 None => None,
                 Some("nvenc") => Some(Engine::Nvenc),
                 Some("amf") => Some(Engine::Amf),
+                Some("videotoolbox") => Some(Engine::VideoToolbox),
                 Some("cpu") => Some(Engine::Cpu),
                 Some(x) => anyhow::bail!("Mesin tidak dikenal: {x}"),
             };
@@ -112,7 +113,7 @@ fn main() -> ExitCode {
     match cancut::ui::launch(o) {
         Ok(()) => ExitCode::SUCCESS,
         Err(e) => {
-            #[cfg(windows)]
+            #[cfg(any(windows, target_os = "macos"))]
             rfd::MessageDialog::new().set_level(rfd::MessageLevel::Error).set_title("CanCut").set_description(format!("CanCut tidak bisa dibuka.\n{e}")).show();
             eprintln!("Galat: {e}");
             ExitCode::FAILURE

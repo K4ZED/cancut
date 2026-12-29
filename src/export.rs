@@ -27,16 +27,24 @@ pub enum Engine {
     Nvenc,
     Amf,
     MediaCodec,
+    VideoToolbox,
     Cpu,
 }
 impl Engine {
     /// Yang mungkin ada di sistem ini.
-    pub const ALL: &[Engine] = if crate::sistem::PONSEL { &[Engine::MediaCodec, Engine::Cpu] } else { &[Engine::Nvenc, Engine::Amf, Engine::Cpu] };
+    pub const ALL: &[Engine] = if crate::sistem::PONSEL {
+        &[Engine::MediaCodec, Engine::Cpu]
+    } else if cfg!(target_os = "macos") {
+        &[Engine::VideoToolbox, Engine::Cpu]
+    } else {
+        &[Engine::Nvenc, Engine::Amf, Engine::Cpu]
+    };
     pub fn label(self) -> &'static str {
         match self {
             Engine::Nvenc => "NVIDIA (NVENC)",
             Engine::Amf => "AMD (AMF)",
             Engine::MediaCodec => "Chip video HP",
+            Engine::VideoToolbox => "Apple (VideoToolbox)",
             Engine::Cpu => "Prosesor (CPU)",
         }
     }
@@ -48,6 +56,8 @@ impl Engine {
             (Engine::Amf, Codec::Hevc) => "hevc_amf",
             (Engine::MediaCodec, Codec::H264) => "h264_mediacodec",
             (Engine::MediaCodec, Codec::Hevc) => "hevc_mediacodec",
+            (Engine::VideoToolbox, Codec::H264) => "h264_videotoolbox",
+            (Engine::VideoToolbox, Codec::Hevc) => "hevc_videotoolbox",
             (Engine::Cpu, Codec::H264) => "libx264",
             (Engine::Cpu, Codec::Hevc) => "libx265",
         }
@@ -585,6 +595,7 @@ fn encoder_args(e: Engine, s: &Settings) -> Vec<String> {
         Engine::Nvenc => &["-preset", "p4", "-rc", "vbr", "-spatial-aq", "1", "-bf", "2"],
         Engine::Amf => &["-usage", "transcoding", "-quality", "balanced", "-rc", "vbr_peak"],
         Engine::MediaCodec => &["-bitrate_mode", "vbr"],
+        Engine::VideoToolbox => &["-realtime", "0"],
         Engine::Cpu if s.codec == Codec::H264 => &["-preset", if s.short > 1080 { "veryfast" } else { "fast" }],
         Engine::Cpu => &["-preset", if s.short > 1080 { "ultrafast" } else { "veryfast" }, "-x265-params", "log-level=error"],
     };
