@@ -21,6 +21,9 @@ pub const PETUNJUK_SUARA: &str = "Suara Indonesia belum ada di Windows ini. Tamb
 pub const CTRL: &str = "Ctrl";
 /// Versi baru bisa dipasang sendiri, termasuk saat CanCut ditutup.
 pub const PASANG_SENDIRI: bool = true;
+/// FFmpeg di sini bisa 9.1 ke atas: menolak `-thread_queue_size`, dan penyandi AAC bawaannya bisa
+/// berputar tanpa henti.
+pub const FFMPEG_BARU: bool = false;
 
 // ---------- Proses dan file ----------
 

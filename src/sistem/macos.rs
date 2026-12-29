@@ -16,6 +16,9 @@ pub const PETUNJUK_SUARA: &str = "Suara Indonesia belum ada di Mac ini. Tambahka
 pub const CTRL: &str = "Cmd";
 /// Versi baru dipasang pengguna sendiri dari .dmg.
 pub const PASANG_SENDIRI: bool = false;
+/// FFmpeg di sini bisa 9.1 ke atas: menolak `-thread_queue_size`, dan penyandi AAC bawaannya bisa
+/// berputar tanpa henti.
+pub const FFMPEG_BARU: bool = true;
 
 // ---------- Proses dan file ----------
 

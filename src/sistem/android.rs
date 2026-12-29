@@ -21,6 +21,9 @@ pub const BRANKAS: &str = "Android Keystore";
 pub const PETUNJUK_SUARA: &str = "Suara Indonesia belum ada di HP ini. Tambahkan lewat Setelan HP, Text-to-speech, lalu buka ulang CanCut.";
 pub const CTRL: &str = "Ctrl";
 pub const PASANG_SENDIRI: bool = false;
+/// FFmpeg di sini bisa 9.1 ke atas: menolak `-thread_queue_size`, dan penyandi AAC bawaannya bisa
+/// berputar tanpa henti.
+pub const FFMPEG_BARU: bool = true;
 
 // ---------- Jembatan ke Java ----------
 
