@@ -1,76 +1,78 @@
 <div align="center">
 
-<img src="assets/logo.png" width="96" alt="Logo CanCut">
+<a href="https://github.com/thumanggors/cancut/releases/latest"><img src="docs/gambar/hero.png" width="100%" alt="CanCut di Windows dan Android, terselip di balik karet celana yang sekaligus menjadi timeline video"></a>
 
-# CanCut
+<a href="https://github.com/thumanggors/cancut/releases/latest"><img src="docs/gambar/unduh-windows.png" width="300" alt="Unduh untuk Windows"></a>&nbsp;&nbsp;<a href="https://github.com/thumanggors/cancut/releases/latest"><img src="docs/gambar/unduh-android.png" width="300" alt="Unduh untuk Android"></a>
 
-**Editor video gratis dan open source untuk Windows dan Android, berbahasa Indonesia. Ekspor tanpa watermark, tanpa wajib punya akun.**
+<a href="https://github.com/thumanggors/cancut/releases/latest"><img src="https://img.shields.io/github/v/release/thumanggors/cancut?label=rilis&style=flat-square&labelColor=07111C&color=25B8C8" alt="rilis"></a> <a href="https://github.com/thumanggors/cancut/stargazers"><img src="https://img.shields.io/github/stars/thumanggors/cancut?label=bintang&style=flat-square&labelColor=07111C&color=25B8C8" alt="bintang"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/thumanggors/cancut?label=lisensi&style=flat-square&labelColor=07111C&color=25B8C8" alt="lisensi"></a> <a href="https://github.com/thumanggors/cancut/actions/workflows/rilis.yml"><img src="https://img.shields.io/github/actions/workflow/status/thumanggors/cancut/rilis.yml?branch=main&label=build&style=flat-square&labelColor=07111C" alt="build"></a>
 
-[![Rilis](https://img.shields.io/github/v/release/thumanggors/cancut?label=rilis)](https://github.com/thumanggors/cancut/releases/latest)
-[![Build](https://img.shields.io/github/actions/workflow/status/thumanggors/cancut/rilis.yml?branch=main&label=build)](https://github.com/thumanggors/cancut/actions/workflows/rilis.yml)
-[![Lisensi MIT](https://img.shields.io/github/license/thumanggors/cancut?label=lisensi)](LICENSE)
-
-[**Unduh untuk Windows dan Android**](https://github.com/thumanggors/cancut/releases/latest) · [English](README.en.md)
-
-<img src="docs/gambar/demo-filter.gif" width="860" alt="Mengganti filter di CanCut saat video sedang diputar">
+[English](README.en.md)
 
 </div>
 
-Ya, namanya memang cancut. Logonya juga.
+<img src="docs/gambar/pita.png" width="100%" alt="">
+
+## Ganti filter sambil videonya jalan
+
+<img src="docs/gambar/demo-filter.gif" width="100%" alt="Mengganti filter di CanCut saat video sedang diputar">
+
+Pratinjau dan hasil ekspor digambar oleh mesin yang sama, jadi yang Anda lihat adalah yang Anda dapat.
+
+## Di balik karetnya
+
+<div align="center">
+
+<img src="docs/gambar/fitur-1.png" width="49%" alt="Panel efek CanCut: 120 efek, 118 filter, dan 106 transisi">&nbsp;<img src="docs/gambar/fitur-2.png" width="49%" alt="Panel gaya subtitle: subtitle dibuat dari ucapan di perangkat Anda, dengan 52 gaya">
+<img src="docs/gambar/fitur-3.png" width="49%" alt="Panel Agent AI: tulis ide video, lalu AI menyusunnya">&nbsp;<img src="docs/gambar/fitur-4.png" width="49%" alt="Panel musik: 72 musik dan 71 efek suara buatan sendiri">
+
+</div>
+
+**Juga ada:** hapus latar tanpa layar hijau, retouch wajah, lacak objek, kurva kecepatan, keyframe, LUT `.cube`, edit video lewat teks, impor dan simpan SRT, rekam suara, serta teks jadi suara. Ekspor dari 480p sampai 8K, dalam MP4 atau MOV, dengan H.264 atau HEVC.
 
 ## Kenapa CanCut
 
 - **File Anda tetap di perangkat.** Subtitle otomatis, hapus latar, dan bingkai otomatis diproses di komputer atau HP Anda sendiri.
-- **Tidak ada watermark dan tidak wajib masuk.** Semua fitur edit bisa dipakai tanpa akun.
-- **AI pilihan Anda sendiri.** Agent AI bisa memakai Claude, OpenAI, Gemini, OpenRouter, atau server lokal. Anda menentukan data apa yang boleh dikirim.
-- **Kodenya terbuka.** Ditulis dengan Rust, dan satu basis kode dipakai untuk Windows dan Android.
+- **Tidak ada watermark, tidak wajib masuk.** Semua fitur edit bisa dipakai tanpa akun.
+- **AI pilihan Anda sendiri.** Claude, OpenAI, Gemini, OpenRouter, atau server lokal. Anda menentukan data apa yang boleh dikirim.
+- **Kodenya terbuka.** Ditulis dengan Rust, satu basis kode untuk Windows dan Android.
 
-## Isinya
+<img src="docs/gambar/pita.png" width="100%" alt="">
 
-<img src="docs/gambar/pustaka.png" alt="Panel efek, transisi, filter, dan gaya subtitle">
+## Mulai
 
-| | |
-|---|---|
-| **Pustaka** | 120 efek, 118 filter, 106 transisi, 52 gaya caption |
-| **Suara** | 72 musik dan 71 efek suara yang dibuat dari kode, rekam suara, teks jadi suara |
-| **Subtitle** | Otomatis dari ucapan, impor dan simpan SRT, edit video lewat teks |
-| **Gambar** | Hapus latar, retouch wajah, lacak objek, kurva kecepatan, keyframe |
-| **Ekspor** | 480p sampai 8K, MP4 atau MOV, H.264 atau HEVC |
-
-<table>
-<tr>
-<td width="74%"><img src="docs/gambar/beranda-windows.png" alt="Beranda CanCut di Windows"></td>
-<td width="26%"><img src="docs/gambar/lab-ai-android.png" alt="Lab AI di CanCut Android"></td>
-</tr>
-</table>
-
-## Mulai dalam 60 detik
-
-1. Unduh dari [halaman rilis](https://github.com/thumanggors/cancut/releases/latest): file `.exe` untuk Windows, atau `.apk` untuk HP Android 10 ke atas (arm64).
+1. Unduh dari [halaman rilis](https://github.com/thumanggors/cancut/releases/latest): `.exe` untuk Windows, `.apk` untuk HP Android 10 ke atas (arm64).
 2. Pasang, buka, lalu tekan **Buat proyek** (di HP: **Video baru**).
 3. Masukkan video, potong di timeline, lalu tekan **Ekspor**.
 
-Installer Windows belum memakai sertifikat penerbit, jadi SmartScreen bisa menampilkan peringatan. Android akan meminta izin memasang aplikasi dari luar Play Store. Subtitle otomatis mengunduh model suara saat pertama kali dipakai.
+> [!NOTE]
+> Installer Windows belum memakai sertifikat penerbit, jadi SmartScreen bisa menampilkan peringatan. Android akan meminta izin memasang aplikasi dari luar Play Store. Subtitle otomatis mengunduh model suara saat pertama kali dipakai.
+
+**Tidak bisa dibuka?** [Buat laporan](https://github.com/thumanggors/cancut/issues) dengan tipe perangkat dan versi Windows atau Android Anda.
 
 ## Yang belum ada
 
-- Versi macOS, Linux, dan iOS.
+- Versi resmi macOS, Linux, dan iOS. Usulan untuk [macOS](https://github.com/thumanggors/cancut/pull/6) dan [Linux](https://github.com/thumanggors/cancut/pull/23) sudah masuk dan belum digabung.
 - Tampilan dalam bahasa selain Indonesia.
 - Login Google dan sinkronisasi cloud belum aktif di rilis resmi.
 - Kerja tim dalam satu proyek, pustaka templat online, dan pembuatan gambar atau video dengan AI.
 
-## Cara kerjanya
+<details>
+<summary><b>Cara kerjanya</b></summary>
+
+<br>
 
 Antarmukanya memakai [egui](https://github.com/emilk/egui). Efek, filter, dan transisi digambar GPU lewat wgpu, dengan compositor yang sama untuk pratinjau dan ekspor. FFmpeg membaca dan menulis video sebagai program terpisah, dan whisper.cpp mengubah ucapan menjadi teks.
 
 Rincian kode, tes, dan cara membuat rilis ada di [catatan pengembangan](docs/PENGEMBANGAN.md).
 
-## Ikut membantu
+</details>
 
-Laporan bug, ide, dan pull request diterima. Mulai dari [CONTRIBUTING.md](CONTRIBUTING.md).
+## Ikut menjahit
+
+Laporan bug, ide, dan pull request diterima. Mulai dari [CONTRIBUTING.md](CONTRIBUTING.md). Kalau CanCut berguna, beri bintang supaya orang lain ikut menemukannya.
 
 ## Lisensi
 
-Kode CanCut berlisensi [MIT](LICENSE), © 2026 Vexana Digital. Komponen lain memakai lisensinya masing-masing, termasuk FFmpeg (GPL); daftarnya ada di [LISENSI.md](LISENSI.md).
+Kode CanCut berlisensi [GPL-3.0](LICENSE), © 2026 Vexana Digital. Anda boleh memakai, mengubah, dan membagikannya; versi ubahan yang dibagikan harus tetap open source dengan lisensi yang sama. Versi 0.5.2 dan sebelumnya dirilis dengan lisensi MIT. Komponen lain memakai lisensinya masing-masing, termasuk FFmpeg (GPL); daftarnya ada di [LISENSI.md](LISENSI.md).
 
 CanCut adalah proyek independen dan tidak terkait dengan CapCut atau ByteDance.

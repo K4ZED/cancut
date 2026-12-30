@@ -3,7 +3,7 @@ name = "cancut"
 version = "0.5.0"
 edition = "2024"
 description = "CanCut - editor video desktop"
-license = "MIT"
+license = "GPL-3.0-only"
 default-run = "cancut"
 
 [lib]

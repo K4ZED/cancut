@@ -36,4 +36,4 @@ cargo test --lib
 cargo test --test tahap1_editor
 ```
 
-Daftar tes lengkap ada di [catatan pengembangan](docs/PENGEMBANGAN.md). Satu pull request sebaiknya berisi satu perubahan. Kode yang Anda kirim akan berlisensi MIT, sama seperti proyek ini.
+Daftar tes lengkap ada di [catatan pengembangan](docs/PENGEMBANGAN.md). Satu pull request sebaiknya berisi satu perubahan. Kode yang Anda kirim akan berlisensi GPL-3.0, sama seperti proyek ini.
